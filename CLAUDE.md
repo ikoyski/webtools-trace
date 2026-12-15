@@ -19,3 +19,7 @@ This repository provides deployment configurations for the Zipkin tracing server
 ## Guidelines
 - This project is a deployment wrapper for the official Zipkin server.
 - Any changes to deployment manifests should be tested against a K8s cluster.
+
+## Homelab deployment context
+
+Before changing hosting, deployment, ingress or monitoring, read the private `ikoyski/myhomelab` repository's `docs/agent-start-here.md` and `docs/repository-catalog.md`, then inspect the corresponding guest deployment files and live host. This repository owns application code, not the complete homelab runtime definition. Do not infer private host details or claim live health from source/CI alone. Keep private deployment data and credentials out of this repository.
